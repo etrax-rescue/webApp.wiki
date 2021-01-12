@@ -1,4 +1,4 @@
-
+![etrax | rescue Logo](https://tutorials.etrax.at/github_wiki_grafiken/etrax_rescue_logo.jpg)
 # Anwender*innendokumentation
 **eTrax  rescue** ist eine Cloud-Software zur Abwicklung von
 Personensucheinsätzen. Die Software wurde initial für den Einsatz durch
@@ -7,7 +7,7 @@ spezifisch für diese Zielgruppe entwickelt, soll aber nicht auf diese
 beschränkt sein. Die standardisierten Abläufe sind für die Abwicklung
 von Personensuchen entwickelt und erprobt.  
 Durch die Unterstützung durch die Internet Privatstiftung Austria
-(netIdee Projekt 4546) steht **eTrax  rescue** als MIT lizenzierte
+([netIdee Projekt 4546](https://netidee.at/etrax-rescue)) steht **eTrax  rescue** als MIT lizenzierte
 OpenSource Software für die Allgemeinheit kostenfrei zur Verfügung.  
 Dieses Handbuch beschreibt die Anwendung der Software für Benutzer.
 Darin werden alle verfügbaren Module separat beschrieben. Das Handbuch
